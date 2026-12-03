@@ -1,0 +1,152 @@
+[
+  {
+    "product_name": "Wireless Bluetooth Headphones",
+    "rating": 5,
+    "review_text": "Absolutely love these! The sound quality is amazing and the battery lasts forever. Highly recommend."
+  },
+  {
+    "product_name": "Wireless Bluetooth Headphones",
+    "rating": 1,
+    "review_text": "Terrible product. They broke after just two days of use. The sound is muffled and they are very uncomfortable."
+  },
+  {
+    "product_name": "Smart Fitness Watch",
+    "rating": 4,
+    "review_text": "Good value for the price. The step tracker is accurate, but the app interface is a bit confusing. Overall, I am satisfied."
+  },
+  {
+    "product_name": "Smart Fitness Watch",
+    "rating": 3,
+    "review_text": "It is just okay. Not bad, but not great either. The design is nice, but it lacks some advanced features I was hoping for."
+  },
+  {
+    "product_name": "Ergonomic Office Chair",
+    "rating": 5,
+    "review_text": "Best purchase ever for my home office! My back pain is completely gone. Very easy to assemble and extremely comfortable."
+  },
+  {
+    "product_name": "Ergonomic Office Chair",
+    "rating": 2,
+    "review_text": "Disappointing. The chair squeaks every time I move. The cushion is too hard and not ergonomic at all."
+  },
+  {
+    "product_name": "Wireless Noise-Cancelling Headphones",
+    "rating": 5,
+    "review_text": "Absolutely amazing sound quality and the noise cancellation works perfectly. Battery life is impressive too."
+  },
+  {
+    "product_name": "Smartphone Tripod Stand",
+    "rating": 4,
+    "review_text": "Very stable and easy to adjust. Great for recording videos, but the build could feel a bit more premium."
+  },
+  {
+    "product_name": "Portable Bluetooth Speaker",
+    "rating": 3,
+    "review_text": "Decent sound for its size, but bass is lacking. Good for casual use but not for parties."
+  },
+  {
+    "product_name": "Electric Toothbrush",
+    "rating": 5,
+    "review_text": "My teeth feel much cleaner compared to a manual brush. Long battery life and multiple modes are very useful."
+  },
+  {
+    "product_name": "Laptop Cooling Pad",
+    "rating": 3,
+    "review_text": "Helps keep my laptop temperature down during gaming sessions. Fans are a bit noisy though."
+  },
+  {
+    "product_name": "Reusable Water Bottle",
+    "rating": 5,
+    "review_text": "Keeps water cold for hours. Durable and eco-friendly, exactly what I needed."
+  },
+  {
+    "product_name": "Gaming Mouse",
+    "rating": 4,
+    "review_text": "Very responsive and comfortable for long sessions. Software customization is a plus."
+  },
+  {
+    "product_name": "LED Desk Lamp",
+    "rating": 3,
+    "review_text": "Provides good lighting, but the touch controls are sometimes unresponsive."
+  },
+  {
+    "product_name": "Fitness Resistance Bands Set",
+    "rating": 5,
+    "review_text": "Great quality bands with different resistance levels. Perfect for home workouts."
+  },
+  {
+    "product_name": "Wireless Charging Pad",
+    "rating": 4,
+    "review_text": "Charges my phone quickly and looks sleek on my desk. Slightly heats up during use."
+  },
+  {
+    "product_name": "Mechanical Keyboard",
+    "rating": 5,
+    "review_text": "Typing feels fantastic and the build quality is excellent. The RGB lighting is a nice bonus."
+  },
+  {
+    "product_name": "Action Camera",
+    "rating": 4,
+    "review_text": "Video quality is okay, but stabilization could be better. Good for beginners."
+  },
+  {
+    "product_name": "Smart Home Plug",
+    "rating": 4,
+    "review_text": "Easy to set up and works well with my smart home system. App could use some improvements."
+  },
+  {
+    "product_name": "Electric Kettle",
+    "rating": 5,
+    "review_text": "Boils water very quickly and is easy to use. Sleek design fits nicely in my kitchen."
+  },
+  {
+    "product_name": "Backpack for Travel",
+    "rating": 4,
+    "review_text": "Spacious and comfortable to carry. Zippers feel sturdy, but it could use more compartments."
+  },
+  {
+    "product_name": "4K Monitor",
+    "rating": 5,
+    "review_text": "Stunning display quality with vibrant colors. Perfect for both work and entertainment."
+  },
+  {
+    "product_name": "USB-C Hub",
+    "rating": 3,
+    "review_text": "Works as expected, but gets warm after extended use. Build quality is average."
+  },
+  {
+    "product_name": "Air Purifier",
+    "rating": 5,
+    "review_text": "Noticeable improvement in air quality. Quiet operation and easy filter replacement."
+  },
+  {
+    "product_name": "Running Shoes",
+    "rating": 4,
+    "review_text": "Very comfortable and lightweight. Good support, but sizing runs slightly small."
+  },
+  {
+    "product_name": "Digital Alarm Clock",
+    "rating": 3,
+    "review_text": "Simple and functional, but the display is too bright at night even on the lowest setting."
+  },
+  {
+    "product_name": "Wireless Earbuds",
+    "rating": 1,
+    "review_text": "Awful quality. The earbuds disconnect repeatedly, sound distorted, and battery dies fast. Very frustrating purchase."
+  },
+  {
+    "product_name": "Portable Blender",
+    "rating": 1,
+    "review_text": "Worst blender I have used. It leaks badly, blades are weak, and it failed after two days."
+  },
+  {
+    "product_name": "Phone Case",
+    "rating": 2,
+    "review_text": "Not impressed. The case feels cheap and loose, and the buttons are stiff and annoying."
+  },
+  {
+    "product_name": "Desk Organizer",
+    "rating": 2,
+    "review_text": "Poor build and rough edges. Drawers jam often, and overall it feels low quality."
+  }
+]
